@@ -1,0 +1,11 @@
+{
+  "both_correct": 8637,
+  "only_random": 218,
+  "only_word2vec": 205,
+  "both_wrong": 709,
+  "accuracy_difference": -0.0013307400962227454,
+  "bootstrap_95": [
+    -0.0058347834988228065,
+    0.002866209438018221
+  ]
+}
