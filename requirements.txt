@@ -1,0 +1,4 @@
+-r requirements-demo.txt
+scipy==1.16.3
+scikit-learn==1.8.0
+gensim==4.4.0
